@@ -5,7 +5,22 @@
     padding: 0;
 font-family: "Oswald", sans-serif;
 }
+a{
+    text-decoration: none;
+}
+.float-left{
+    
+    float:left;
+}
 
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.clearfix{
+    clear:both;
+}
 
 .page-login{
     width: 100%;
@@ -24,6 +39,7 @@ font-family: "Oswald", sans-serif;
 
 .box-body{
     padding:16px;
+    background-color: #fff;
 }
 .box-header{
     padding: 16px;
@@ -68,8 +84,82 @@ form{
     padding:8px;
     width:300px;
     background-color: #0463bd;
+} 
+
+.text-center{ 
+    text-align: center !important;
 }
 
-.text-center{
-    text-align: center !important;
+.alert{
+    padding:10px 16px;
+    border: 1px solid;
+}
+.alert-eror{
+    background-color: rgba(238, 104, 131, 0.933);
+    border:1px solid #e43131;
+    color:#e70707 ;
+}
+
+.navbar{
+    height:60px;
+    width: 100%;
+    background-color: #3963ee;
+}
+
+.nav-brand{
+    display: inline-block;
+    color: #fff;
+    padding: 15px 0;
+    margin-right: 16px;
+}
+
+.nav-menu{
+   display: flex;
+    list-style: none;
+}
+
+.nav-menu  li a{
+    color: #fff;
+    padding: 20px;
+    display: inline-block;
+}
+
+.nav-menu li:hover {
+     border-top:1px solid #ddd ;
+   
+}
+.nav-menu li .dropdown{
+    border: 1px solid #ddd;
+    background-color: #fff;
+    list-style: none;
+    position: absolute;
+    display: none;
+}
+
+.nav-menu li .dropdown a{
+   color: #333;
+
+}
+
+.nav-menu li .dropdown li:hover a{
+    color: #fff;
+}
+
+
+.nav-menu li:hover .dropdown{
+    display: block;
+    
+}
+.nav-menu .dropdown  li:hover a{
+    display: block;
+    background-color: #0463bd;
+    
+}
+
+.content{
+    padding: 80px 0 30px 0;
+}
+
+.footer{
+padding: 20px 0;
 }
