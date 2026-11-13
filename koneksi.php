@@ -1,3 +1,3 @@
 <?php
-  $coon = mysqli_connect('localhost','root','','db_sekolah');
+  $conn = mysqli_connect('localhost','root','','db_sekolah');
 ?>

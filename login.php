@@ -45,7 +45,7 @@ if (isset($_POST['submit'])) {
                         $user = $_POST['user'];
                         $password = $_POST['pass'];
 
-                        $cek = mysqli_query($coon, "SELECT * FROM pengguna WHERE username ='$user'");
+                        $cek = mysqli_query($conn, "SELECT * FROM pengguna WHERE username ='$user'");
                         if (mysqli_num_rows($cek) > 0) {
                             $d = mysqli_fetch_object($cek);
                             if (md5($password) == $d->password) {
