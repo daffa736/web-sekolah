@@ -25,7 +25,7 @@ include __DIR__ . '/../koneksi.php';
                     </div>
                     <div class="form-group">
 
-                        <label>Nama</label>
+                        <label>Level</label>
                         <select name="level" class="input-control" required>
                             <option value="">Pilih</option>
                             <option value="Super Admin">Super Admin</option>

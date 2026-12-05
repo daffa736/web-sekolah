@@ -31,7 +31,7 @@ if(!isset($_SESSION['status_login'])){
 
                 <li><a href="pengguna.php">Pengguna</a></li>
 
-                <?php }elseif($_SESSION['ulevel'] == 'Admin'){ ?>
+                <?php }elseif($_SESSION['ulevel'] == 'Admin'){ ?> 
 
                 <li><a href="">Jurusan</a></li>
                 <li><a href="">Galeri</a></li>
